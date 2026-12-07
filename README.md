@@ -197,6 +197,31 @@ cap, the next payment, the key expiry and a Cancel button without opening the de
 `2d2a5ff`). Points 1 and 3 match the limits the agent already works under: a cap per period, an
 expiry, and revoking in one transaction.
 
+### Second named user: X [@iammrsiro](https://x.com/iammrsiro)
+
+They are outside the team and subscribed from their own wallet [`0xCfc16091e50c659E8851E4Ed6898c4583c4AdDFc`](https://celoscan.io/address/0xCfc16091e50c659E8851E4Ed6898c4583c4AdDFc)
+(Altana passkey wallet). On 2026-12-07 they subscribed to plan 1 "0xTu Alpha Weekly" with
+**Start now**. Same job as above: a weekly USDT payment the agent collects under a capped key they
+can revoke in one transaction. Their CELO and USDT came from USDT on BNB Chain, bridged and swapped
+to Celo minutes before they subscribed; no step of that path touches the builder's wallets. They
+found Recurra through the builder's launch post on X, and the builder walked them through the steps.
+
+| Step | Transaction | What the chain shows |
+|---|---|---|
+| Session grant | [`0xfe1626c4…a498`](https://celoscan.io/tx/0xfe1626c448bae69bdef708ba6381516af3de6f4433a6e9ee28e9250d14bda498) | 2026-12-07 03:23:48 UTC: authorizes the session key of subscription 4. No ERC-8021 tag (SDK gap, above). |
+| Subscribe, start now | [`0xe8db4dc4…4b53`](https://celoscan.io/tx/0xe8db4dc46ddf2c1c4cc7a735e18a414ebc277ab078af7c521f9ed76d51c04b53) | 03:24:10 UTC: `Subscribed(subId 4, periods 2971 to 2978)` and `Charged(subId 4, period 2971)`: **0.25 USDT** paid at sign-up to `0xd1AffC3b…5BFB`. **Tagged** `altana,vn_brief_agent,celo_9eb672380885` (inside the relayed call). |
+
+Their feedback, translated from Vietnamese:
+
+> "Recurra fits anything billed per period: paid signal/alpha groups, AI tool or bot subscriptions,
+> DAO or community membership fees. Instead of reminding everyone to transfer at the end of each
+> month, it just collects. Handy that there's a ready-made payment link: I approved once and was
+> subscribed, and fees on Celo are cheap. At first it was a bit unclear how much I was authorizing
+> and on which date I'd be charged, so a reminder before each charge and a page listing my active
+> subscriptions would make it easier. I feel reasonably safe because the amount per period is
+> fixed, every tx is visible on-chain, and I can cancel. But if the revoke button were right on the
+> main screen instead of having to look for it, I'd feel even more comfortable."
+
 ## Costs for a subscriber
 
 - Altana KeyStore fee when a key is first granted: $0.50 per key, paid in CELO. A new wallet
